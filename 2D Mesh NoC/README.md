@@ -1,1 +1,1 @@
-This project involves developing a Network-on-Chip (NoC) system using SystemC, including a 2D 4x4 Mesh and Torus. For each topologies, a comprehensive performance analysis was conducted using testbenches to simulate uniform and neighbouring traffic patterns and measure average packet delay.
+A Network-on-Chip (NoC) system was developed using SystemC, including a 2D 4x4 Mesh and Torus. For each topologies, a comprehensive performance analysis was conducted using testbenches to simulate uniform and neighbouring traffic patterns and measure average packet delay.
